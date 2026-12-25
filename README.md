@@ -9,7 +9,7 @@ I am Francesco, Geospatial Machine Learning Engineer in the space sector, based 
 - Imagery tiling services
 - Deep learning for object detection and segmentation in SAR and optical satellite imagery
 - Data fusion (e.g. fusing AI-detections with AIS data or other data sources)
-- Neural networks performance monitoring in production
+- MLOps (neural networks performance monitoring and deployment in production)
 
 ## 📄 Publications & featured articles
 - [Assessing the impact of off-nadir image acquisition on the performance of a deep learning model for on-board ship segmentation](https://doi.org/10.5281/zenodo.24024768)
